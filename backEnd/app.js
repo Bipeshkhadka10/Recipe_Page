@@ -10,7 +10,8 @@ const recipeRouter = require('./server/routes/recipe')
 app.use('/uploads',express.static(path.join(__dirname,'uploads')))
 // using cors it allows domian to interacts
 app.use(cors({
-    origin:"http://localhost:5173",
+    origin:["http://localhost:5173",
+    "https://recipe-page-one-rosy.vercel.app"],
     credentials:true // if use cookies
 }))
 app.use(express.json());
