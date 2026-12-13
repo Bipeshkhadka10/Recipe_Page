@@ -13,12 +13,7 @@ app.use(cors({
     origin:"http://localhost:5173",
     credentials:true // if use cookies
 }))
-
-
 app.use(express.json());
-
-
-
 // recipe Routes
 app.use('/',recipeRouter);
 

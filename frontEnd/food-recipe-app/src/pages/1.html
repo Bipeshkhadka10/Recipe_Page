@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <style>
+    *{
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+    }
+    .nav-container{
+      display: flex;
+      flex-direction:row;
+      height: 20vh;
+      width: 100%;
+      justify-content: space-around;
+      align-items:center;
+      background-color: rgb(142, 126, 126);
+      position: static;
+    }
+
+    img{
+      height: 70px;
+      background: transparent;
+      border: 1px solid blue;
+      border-radius: 100px;
+    }
+    nav{
+      width: 60%;
+    }
+
+    .nav-container nav ul {
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+    .nav-container nav ul li a{
+      font-size: medium;
+      font-family: sans-serif;
+      font-weight: 500;
+      color: rgb(84, 48, 48);
+      text-decoration: none;
+    }
+    .main{
+     
+      
+      height: 100vh;
+      width: 100vw;
+      background-color: burlywood;
+      overflow:auto;
+    }
+    .child{
+      height: 30vh;
+      width: 60vw;
+    }
+    button{
+      display: inline-block;
+      width: 50vw;
+    }
+    .container-main{
+      height: 80vh;
+      width: 100vw;
+      background-color: blue;
+      position: relative;
+    }
+    .container1,.container2{
+      height: 40vh;
+      width: 40vh;
+      position: absolute;
+    }
+    .container1{
+      background-color: aliceblue;
+      z-index: 1;
+    }
+    .container2{
+      background-color: yellow;
+      z-index: 2;
+    
+    }
+  </style>
+
+</head>
+<body>
+  
+  <div>
+    <div class="nav-container">
+    <div id="logo"><img src="https://imgs.search.brave.com/Ftk2E1ASEBfr30l7WcrsWgU0yvM6zs1Y02RZchL5QLg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vdmlzdGFwcmlu/dC9pbWFnZXMvd180/NjAsaF80NTksY19z/Y2FsZS9mX2F1dG8s/cV9hdXRvL3YxNzA2/MTkzNTE4L2lkZWFz/LWFuZC1hZHZpY2Ut/cHJvZC9ibG9nYWRt/aW4vYXR0YWNobWVu/dF85MTI3NjQ1Ni1l/MTUxNTU5Mzk4NDg2/Ny9hdHRhY2htZW50/XzkxMjc2NDU2LWUx/NTE1NTkzOTg0ODY3/LmpwZz9faT1BQQ" alt="company_logo"></div>
+    <nav>
+      <ul>
+        <li><a href="" target="_blank">Home</a></li>
+        <li><a href="" target="_blank">About</a></li>
+        <li><a href="" target="_blank">Contact</a></li>
+        <li><a href="" target="_blank">Service</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="main">
+    <!-- <div class="parent">
+      <div class="child"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda obcaecati placeat expedita, at possimus eveniet perspiciatis velit reiciendis reprehenderit explicabo non aliquam, sequi vitae! Voluptatem dolore accusamus sed laboriosam! Et.</p></div>
+      <div class="child"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda obcaecati placeat expedita, at possimus eveniet perspiciatis velit reiciendis reprehenderit explicabo non aliquam, sequi vitae! Voluptatem dolore accusamus sed laboriosam! Et.</p></div>
+      <div class="child"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda obcaecati placeat expedita, at possimus eveniet perspiciatis velit reiciendis reprehenderit explicabo non aliquam, sequi vitae! Voluptatem dolore accusamus sed laboriosam! Et.</p></div>
+      <div class="child"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda obcaecati placeat expedita, at possimus eveniet perspiciatis velit reiciendis reprehenderit explicabo non aliquam, sequi vitae! Voluptatem dolore accusamus sed laboriosam! Et.</p></div>
+      <div class="pchild">
+        <button>ram</button>
+        <button>shyam</button>
+        <button>nam</button>
+      </div>
+    </div> -->
+   <div class="container-main">
+    <div class="container1"></div>  
+    <div class="container2"></div>  
+  </div>
+  </div>
+  </div>
+  
+
+ 
+
+  <footer>
+    <p>&copy; 2025 John Doe. All rights reserved.</p>
+  </footer>
+</body>
+</html>   

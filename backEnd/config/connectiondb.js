@@ -1,7 +1,8 @@
 const mongoose = require('mongoose');
 require('dotenv').config();
 
-const URL = process.env.URL;
+// const URL = process.env.URL;
+const URL = process.env.URL_MONGODB_ATLAS
 
 mongoose.connect(URL,{
     useNewUrlParser:true,

@@ -9,12 +9,10 @@ const recipeSchema = new mongoose.Schema({
         type:String,
         required:true
     },
-
     ingredient:{
         type:String,
         required:true
     },
-
     instructions:{
         type:String,
         required:true
